@@ -1,0 +1,827 @@
+<!DOCTYPE html>
+<html lang="id" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Syifa Anjani Rahman — Portofolio Teknik Telekomunikasi</title>
+  <meta name="description" content="Portofolio dan CV Digital Syifa Anjani Rahman, Mahasiswa Sarjana Terapan Teknik Telekomunikasi di Politeknik Negeri Semarang dengan pengalaman magang MMI Engineer di PT Yokogawa Indonesia.">
+  <meta name="author" content="Syifa Anjani Rahman">
+  <meta name="theme-color" content="#FFF7E6">
+
+  <!-- Open Graph Metadata -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Syifa Anjani Rahman — Portofolio Teknik Telekomunikasi">
+  <meta property="og:description" content="Mahasiswa Teknik Telekomunikasi Politeknik Negeri Semarang. Ketertarikan pada telekomunikasi, jaringan komputer, serat optik, penyiaran, dan teknologi industri.">
+  <meta property="og:locale" content="id_ID">
+
+  <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@600;700&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+  <script>
+    (function () {
+      try {
+        var savedTheme = localStorage.getItem("sar_theme");
+        if (savedTheme === "dark" || savedTheme === "light") {
+          document.documentElement.dataset.theme = savedTheme;
+        }
+      } catch (e) {}
+    })();
+  </script>
+</head>
+<body class="is-cover-only">
+  <div class="ambient-bg" aria-hidden="true"></div>
+  <a class="skip-link" href="#main-content" data-i18n="skip">Lewati ke konten utama</a>
+
+  <!-- Navbar / Header -->
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#home" aria-label="Syifa Anjani Rahman — Beranda">
+        <span class="brand-circle" aria-hidden="true">SAR</span>
+        <span class="brand-name">Syifa Anjani Rahman</span>
+      </a>
+
+      <nav class="site-nav" id="site-nav" aria-label="Navigasi utama">
+        <ul class="nav-list">
+          <li><a class="nav-link is-active" href="#home" data-section="home" data-i18n="nav_home">Home</a></li>
+          <li><a class="nav-link" href="#about-me" data-section="about-me" data-i18n="nav_about">About</a></li>
+          <li><a class="nav-link" href="#education" data-section="education" data-i18n="nav_edu">Education</a></li>
+          <li><a class="nav-link" href="#skills" data-section="skills" data-i18n="nav_skills">Skills</a></li>
+          <li><a class="nav-link" href="#experience" data-section="experience" data-i18n="nav_exp">Experience</a></li>
+          <li><a class="nav-link" href="#proyek" data-section="proyek" data-i18n="nav_proyek">Project</a></li>
+          <li><a class="nav-link" href="#projects" data-section="projects" data-i18n="nav_proj">Documentation</a></li>
+          <li><a class="nav-link" href="#certificates" data-section="certificates" data-i18n="nav_cert">Certificates</a></li>
+          <li><a class="nav-link" href="#contact" data-section="contact" data-i18n="nav_contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-controls">
+        <div class="lang-toggle" role="group" aria-label="Pilih bahasa">
+          <button class="lang-btn is-active" type="button" data-lang="id" aria-pressed="true">ID</button>
+          <button class="lang-btn" type="button" data-lang="en" aria-pressed="false">EN</button>
+        </div>
+
+        <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Ganti mode terang atau gelap" aria-pressed="false">
+          <svg class="icon-moon" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+          </svg>
+          <svg class="icon-sun" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"/>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/>
+          </svg>
+        </button>
+
+        <button
+          class="menu-toggle"
+          id="menu-toggle"
+          type="button"
+          aria-expanded="false"
+          aria-controls="mobile-drawer"
+          aria-label="Buka menu navigasi">
+          <span class="menu-line"></span>
+          <span class="menu-line"></span>
+          <span class="menu-line"></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div class="mobile-drawer" id="mobile-drawer" hidden>
+      <nav aria-label="Navigasi seluler">
+        <ul class="mobile-nav-list">
+          <li><a class="mobile-nav-link" href="#home" data-section="home" data-i18n="nav_home">Home</a></li>
+          <li><a class="mobile-nav-link" href="#about-me" data-section="about-me" data-i18n="nav_about">About</a></li>
+          <li><a class="mobile-nav-link" href="#education" data-section="education" data-i18n="nav_edu">Education</a></li>
+          <li><a class="mobile-nav-link" href="#skills" data-section="skills" data-i18n="nav_skills">Skills</a></li>
+          <li><a class="mobile-nav-link" href="#experience" data-section="experience" data-i18n="nav_exp">Experience</a></li>
+          <li><a class="mobile-nav-link" href="#proyek" data-section="proyek" data-i18n="nav_proyek">Project</a></li>
+          <li><a class="mobile-nav-link" href="#projects" data-section="projects" data-i18n="nav_proj">Documentation</a></li>
+          <li><a class="mobile-nav-link" href="#certificates" data-section="certificates" data-i18n="nav_cert">Certificates</a></li>
+          <li><a class="mobile-nav-link" href="#contact" data-section="contact" data-i18n="nav_contact">Contact</a></li>
+        </ul>
+      </nav>
+      <div class="mobile-drawer-actions">
+        <a class="btn btn-navy btn-full" href="assets/documents/Syifa-CV.pdf" download="Syifa-Anjani-Rahman-CV.pdf" data-i18n="btn_download_cv">Download CV</a>
+        <a class="btn btn-outline btn-full" href="mailto:syifaanjani098@gmail.com">syifaanjani098@gmail.com</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- 3. HERO SECTION & PROFIL DIRI -->
+    <section class="hero" id="home" aria-labelledby="hero-title">
+      <div class="container">
+        <!-- Upper Hero (Center-aligned Cover) -->
+        <div class="hero-cover">
+          <div class="cover-stage">
+            <div class="year-chip">
+              
+            </div>
+
+            <h1 class="cover-title" id="hero-title">PORTOFOLIO</h1>
+
+            <!-- Liquid Glass overlapping pill -->
+            <button
+              class="glass-pill glass-pill--role"
+              id="reveal-profile-btn"
+              type="button"
+              aria-expanded="false"
+              aria-controls="about"
+              aria-label="Tampilkan foto dan profil diri Syifa Anjani Rahman">
+              <span>Syifa Anjani Rahman!</span>
+              <span>Klik disini</span>
+            </button>
+
+            <div class="name-badge">
+              <span class="dot-gold" aria-hidden="true"></span>
+              <span>Ingin tahu lebih lanjut tentang saya?</span>
+            </div>
+          </div>
+        </div>
+
+        <hr class="hero-divider" id="hero-divider">
+
+        <!-- Lower Hero (2 Asymmetric Columns: Circular Portrait + Profil Diri) -->
+        <div class="hero-profile" id="about">
+          <!-- Left Column: Circular Portrait with 4-Point Sparkles -->
+          <div class="portrait-col">
+            <div class="portrait-wrap" id="hero-portrait-frame">
+              <!-- Decorative 4-point sparkles -->
+              <svg class="sparkle sp-tr" viewBox="0 0 80 80" fill="none" aria-hidden="true">
+                <defs>
+                  <linearGradient id="grad-bv" x1="0" y1="0" x2="80" y2="80" gradientUnits="userSpaceOnUse">
+                    <stop offset="0%" stop-color="#A9B7C6"/>
+                    <stop offset="100%" stop-color="#2D3A47"/>
+                  </linearGradient>
+                </defs>
+                <path d="M40 2C43 26 54 37 78 40C54 43 43 54 40 78C37 54 26 43 2 40C26 37 37 26 40 2Z" fill="url(#grad-bv)"/>
+              </svg>
+
+              <svg class="sparkle sp-tl" viewBox="0 0 48 48" fill="none" aria-hidden="true">
+                <defs>
+                  <linearGradient id="grad-ry1" x1="0" y1="0" x2="48" y2="48" gradientUnits="userSpaceOnUse">
+                    <stop offset="0%" stop-color="#F7C8D3"/>
+                    <stop offset="100%" stop-color="#B46A72"/>
+                  </linearGradient>
+                </defs>
+                <path d="M24 2C26 16 32 22 46 24C32 26 26 32 24 46C22 32 16 26 2 24C16 22 22 16 24 2Z" fill="url(#grad-ry1)"/>
+              </svg>
+
+              <svg class="sparkle sp-bl" viewBox="0 0 56 56" fill="none" aria-hidden="true">
+                <defs>
+                  <linearGradient id="grad-yg" x1="0" y1="0" x2="56" y2="56" gradientUnits="userSpaceOnUse">
+                    <stop offset="0%" stop-color="#C6D0AC"/>
+                    <stop offset="100%" stop-color="#A8B58A"/>
+                  </linearGradient>
+                </defs>
+                <path d="M28 2C30.5 19 37 25.5 54 28C37 30.5 30.5 37 28 54C25.5 37 19 30.5 2 28C19 25.5 25.5 19 28 2Z" fill="url(#grad-yg)"/>
+              </svg>
+
+              <svg class="sparkle sp-br" viewBox="0 0 48 48" fill="none" aria-hidden="true">
+                <defs>
+                  <linearGradient id="grad-ro" x1="0" y1="0" x2="48" y2="48" gradientUnits="userSpaceOnUse">
+                    <stop offset="0%" stop-color="#F7C8D3"/>
+                    <stop offset="100%" stop-color="#B46A72"/>
+                  </linearGradient>
+                </defs>
+                <path d="M24 2C26 16 32 22 46 24C32 26 26 32 24 46C22 32 16 26 2 24C16 22 22 16 24 2Z" fill="url(#grad-ro)"/>
+              </svg>
+
+              <figure class="portrait-circle">
+                <img
+                  class="portrait-img"
+                  src="assets/images/profile-photo.jpg"
+                  alt="Foto Profil Syifa Anjani Rahman"
+                  onerror="this.hidden=true; this.nextElementSibling.hidden=false;">
+                <div class="portrait-fallback" role="img" aria-label="Bingkai foto profil Syifa Anjani Rahman" hidden>
+                  <span class="portrait-initials">SAR</span>
+                  <span class="portrait-sub">Telecommunication Eng.</span>
+                </div>
+              </figure>
+            </div>
+          </div>
+
+          <!-- Right Column: Profil Diri -->
+          <div class="profile-col">
+            <div class="eyebrow">
+              
+            </div>
+
+            <h2 class="profile-name">Syifa Anjani Rahman</h2>
+
+            <p class="profile-bio" data-i18n="profile_bio_1">
+              Saya merupakan mahasiswa <strong>Sarjana Terapan Teknik Telekomunikasi</strong> di <strong>Politeknik Negeri Semarang</strong> dengan pengetahuan akademis di bidang serat optik, penyiaran, jaringan komputer, dan Internet of Things (IoT).
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. ABOUT ME & INTERESTS SECTION -->
+    <section class="section reveal" id="about-me" aria-labelledby="about-me-heading">
+      <div class="container">
+        <div class="eyebrow">
+          <span class="dot-gold" aria-hidden="true"></span>
+          <span data-i18n="eyebrow_about_me">PROFIL</span>
+        </div>
+        <h2 class="section-heading" id="about-me-heading" data-i18n="about_subtitle">Tentang Saya</h2>
+
+        <div class="glass-panel about-me-card">
+          <p class="about-me-text" data-i18n="profile_bio_2">
+            Saya memiliki pengalaman dalam organisasi, proyek akademik, dan magang industri. Melalui pengalaman tersebut, saya ingin mengembangkan kemampuan teknis, komunikasi, kerja sama tim, manajemen waktu, serta pemecahan masalah.
+          </p>
+          <p class="about-me-text" data-i18n="profile_bio_3">
+            Saya adalah pribadi yang memiliki motivasi belajar tinggi, bertanggung jawab, teliti, dan mampu beradaptasi dengan lingkungan baru. Saya senantiasa terbuka terhadap tantangan dan kesempatan untuk mengembangkan pengetahuan serta keterampilan, khususnya dalam bidang teknologi dan rekayasa telekomunikasi, agar dapat memberikan kontribusi positif di dunia profesional.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section reveal" id="interests" aria-labelledby="interests-heading">
+      <div class="container">
+        <div class="eyebrow">
+          <span class="dot-gold" aria-hidden="true"></span>
+          <span data-i18n="eyebrow_interest">MINAT</span>
+        </div>
+        <h2 class="section-heading" id="interests-heading" data-i18n="bento_interest_title">Bidang Yang Diminati</h2>
+
+        <ul class="interest-chips interest-chips--section">
+          <li>Telekomunikasi</li>
+          <li>Jaringan Komputer</li>
+          <li>Serat Optik</li>
+          <li>Penyiaran</li>
+          <li>Internet of Things (IoT)</li>
+          <li>Automation System</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- 3. EDUCATION TIMELINE SECTION -->
+    <section class="section reveal" id="education" aria-labelledby="education-heading">
+      <div class="container">
+        <div class="eyebrow">
+          <span class="dot-gold" aria-hidden="true"></span>
+          <span data-i18n="eyebrow_edu">PENDIDIKAN</span>
+        </div>
+        <h2 class="section-heading" id="education-heading" data-i18n="edu_heading">Riwayat Pendidikan</h2>
+
+        <ol class="edu-timeline-glass">
+          <li class="edu-card">
+            <div class="edu-logo-box">
+              <img src="assets/images/logo-polines.png" alt="Logo Politeknik Negeri Semarang" loading="lazy">
+            </div>
+            <div class="edu-content">
+              <div class="edu-year">2023 &ndash; 2027</div>
+              <div class="edu-info">
+                <h3>Politeknik Negeri Semarang</h3>
+                <p class="edu-degree">Sarjana Terapan Teknik Telekomunikasi</p>
+                <p class="edu-loc">Semarang, Jawa Tengah</p>
+              </div>
+            </div>
+          </li>
+          <li class="edu-card">
+            <div class="edu-logo-box">
+              <img src="assets/images/logo-sman1-cibeber.jpg" alt="Logo SMAN 1 Cibeber" loading="lazy">
+            </div>
+            <div class="edu-content">
+              <div class="edu-year">2020 &ndash; 2023</div>
+              <div class="edu-info">
+                <h3>SMAN 1 Cibeber</h3>
+                <p class="edu-degree">MIPA</p>
+                <p class="edu-loc">Cianjur, Jawa Barat</p>
+              </div>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- 4. SKILLS & SOFTWARE SECTION -->
+    <section class="section reveal" id="skills" aria-labelledby="skills-heading">
+      <div class="container">
+        <div class="eyebrow">
+          <span class="dot-gold" aria-hidden="true"></span>
+          <span data-i18n="eyebrow_skills">KEMAMPUAN</span>
+        </div>
+        <h2 class="section-heading" id="skills-heading" data-i18n="bento_skill_title">Kemampuan &amp; Perangkat Lunak</h2>
+
+        <div class="skill-groups-grid skill-groups-grid--section">
+          <section class="skill-group skill-group--tech" aria-labelledby="skill-tech-title">
+            <div class="skill-group-head">
+              <span class="skill-group-dot skill-group-dot--navy" aria-hidden="true"></span>
+              <h3 id="skill-tech-title" data-i18n="skill_group_tech">Kemampuan Teknis</h3>
+            </div>
+            <ul class="skill-points">
+              <li>Dasar Telekomunikasi</li>
+              <li>Dasar Serat Optik</li>
+              <li>Dasar Jaringan Komputer</li>
+              <li>Dasar Penyiaran</li>
+              <li>Perancangan Tampilan HMI pada DCS</li>
+            </ul>
+          </section>
+
+          <section class="skill-group skill-group--software" aria-labelledby="skill-sw-title">
+            <div class="skill-group-head">
+              <span class="skill-group-dot skill-group-dot--maroon" aria-hidden="true"></span>
+              <h3 id="skill-sw-title" data-i18n="skill_group_software">Perangkat Lunak</h3>
+            </div>
+            <ul class="skill-points">
+              <li>Microsoft Word</li>
+              <li>Microsoft Excel</li>
+              <li>Microsoft PowerPoint</li>
+              <li>ATOL</li>
+              <li>Cisco Packet Tracer</li>
+              <li>VS Code</li>
+              <li>Arduino IDE</li>
+            </ul>
+          </section>
+
+          <section class="skill-group skill-group--soft" aria-labelledby="skill-soft-title">
+            <div class="skill-group-head">
+              <span class="skill-group-dot skill-group-dot--gold" aria-hidden="true"></span>
+              <h3 id="skill-soft-title" data-i18n="skill_group_soft">Kemampuan Non-Teknis</h3>
+            </div>
+            <ul class="skill-points">
+              <li>Komunikasi</li>
+              <li>Kerja Sama Tim</li>
+              <li>Manajemen Waktu</li>
+              <li>Pemecahan Masalah</li>
+              <li>Kemampuan Beradaptasi</li>
+              <li>Ketelitian</li>
+            </ul>
+          </section>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. EXPERIENCE SECTION -->
+    <section class="section reveal" id="experience" aria-labelledby="experience-heading">
+      <div class="container">
+        <div class="eyebrow">
+          <span class="dot-maroon" aria-hidden="true"></span>
+          <span data-i18n="eyebrow_exp">PENGALAMAN</span>
+        </div>
+        <h2 class="section-heading" id="experience-heading" data-i18n="exp_heading">Pengalaman Industri &amp; Organisasi</h2>
+        <!-- Detailed Experience Cards -->
+        <div class="exp-detail-grid">
+          <article class="glass-panel exp-panel exp-panel--industrial">
+            <div class="exp-panel-top">
+              <div>
+                <span class="exp-tag exp-tag--navy" data-i18n="tag_internship">Magang Industri</span>
+                <h3>PT YOKOGAWA INDONESIA</h3>
+                <p class="exp-role">Engineer &ndash; Divisi MMI Engineer</p>
+              </div>
+              <time class="exp-period">March 2026 &ndash; August 2026</time>
+            </div>
+            <ul class="exp-points">
+              <li>Membantu merancang dan mengembangkan antarmuka tampilan Distributed Control System (DCS).</li>
+              <li>Mendukung kegiatan proyek yang berkaitan dengan perancangan Human Machine Interface (HMI).</li>
+              <li>Berpartisipasi dalam tiga proyek yang berbeda selama periode magang.</li>
+            </ul>
+          </article>
+
+          <article class="glass-panel exp-panel exp-panel--gold">
+            <div class="exp-panel-top">
+              <div>
+                <span class="exp-tag exp-tag--gold" data-i18n="tag_org">Pengalaman Organisasi</span>
+                <h3>Himpunan Mahasiswa Jurusan Teknik Elektro</h3>
+                <p class="exp-role">Penelitian dan Pengembangan &ndash; Anggota Penelitian dan Pengembangan</p>
+              </div>
+              <time class="exp-period">2025 &ndash; 2026</time>
+            </div>
+            <ul class="exp-points">
+              <li>Berperan aktif sebagai Anggota Penelitian dan Pengembangan pada periode kepengurusan 2025&ndash;2026.</li>
+              <li>Mengarahkan anggota himpunan agar menjalankan kegiatan sesuai dengan aturan dan kebijakan yang telah ditetapkan.</li>
+              <li>Melakukan pengawasan dan evaluasi terhadap pelaksanaan program kerja serta kegiatan organisasi.</li>
+              <li>Memberikan masukan dan rekomendasi untuk meningkatkan kualitas kinerja dan pengembangan organisasi.</li>
+            </ul>
+          </article>
+
+          <article class="glass-panel exp-panel exp-panel--org">
+            <div class="exp-panel-top">
+              <div>
+                <span class="exp-tag exp-tag--maroon" data-i18n="tag_org">Pengalaman Organisasi</span>
+                <h3>Himpunan Mahasiswa Jurusan Teknik Elektro</h3>
+                <p class="exp-role">Pengurus Inti &ndash; Sekretaris II</p>
+              </div>
+              <time class="exp-period">2024 &ndash; 2025</time>
+            </div>
+            <ul class="exp-points">
+              <li>Membantu pengelolaan administrasi dan dokumentasi organisasi.</li>
+              <li>Mendukung penyusunan, pengelolaan, dan pengoreksian surat-menyurat.</li>
+              <li>Menaungi Sekretaris bidang dan divisi yang dibawahi.</li>
+              <li>Berkoordinasi dengan Menteri Kesekretarian dan Menteri Dalam Negeri untuk pelaksanaan kegiatan Kesekretarian dan Birokrasi.</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROYEK SECTION -->
+    <section class="section reveal" id="proyek" aria-labelledby="proyek-heading">
+      <div class="container">
+        <div class="eyebrow">
+          <span class="dot-maroon" aria-hidden="true"></span>
+          <span data-i18n="eyebrow_proyek">PORTOFOLIO</span>
+        </div>
+        <h2 class="section-heading" id="proyek-heading" data-i18n="bento_proj_title">Proyek</h2>
+
+        <div class="project-points-grid">
+          <article class="glass-panel project-point-card">
+            <div class="project-point-top">
+              <span class="project-point-num">01</span>
+              <span class="project-point-cat">RF &amp; Antenna</span>
+            </div>
+            <h3>Antenna Engineering</h3>
+            <p>Perancangan dan pembuatan antena array untuk mengoptimalkan pola radiasi, pengarahan berkas, dan penguatan sinyal pada frekuensi kerja yang ditentukan.</p>
+          </article>
+
+          <article class="glass-panel project-point-card">
+            <div class="project-point-top">
+              <span class="project-point-num">02</span>
+              <span class="project-point-cat">Internet of Things</span>
+            </div>
+            <h3>Internet of Things (IoT)</h3>
+            <p>Perancangan dan pembuatan alat deteksi kebakaran berbasis IoT yang terintegrasi dengan antarmuka website pemantauan serta notifikasi peringatan secara real-time melalui Telegram.</p>
+          </article>
+
+          <article class="glass-panel project-point-card">
+            <div class="project-point-top">
+              <span class="project-point-num">03</span>
+              <span class="project-point-cat">Web Application</span>
+            </div>
+            <h3>Web Development</h3>
+            <p>Pembuatan website administrasi untuk mendukung pengelolaan data, pengarsipan dokumen, dan alur administrasi secara lebih terstruktur dan efisien.</p>
+          </article>
+
+          <article class="glass-panel project-point-card">
+            <div class="project-point-top">
+              <span class="project-point-num">04</span>
+              <span class="project-point-cat">Computer Networking</span>
+            </div>
+            <h3>Network Engineering</h3>
+            <p>Perancangan topologi dan arsitektur jaringan komputer untuk Gedung Fakultas Teknik Universitas Negeri Semarang (FT UNNES), meliputi pembagian segmen serta skema routing dan switching.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. SECTION KARYA / PROJECTS (3D FROSTED GLASS FOLDERS) -->
+    <section class="section reveal" id="projects" aria-labelledby="projects-heading">
+      <div class="container">
+        <div class="section-top-row">
+          <div>
+            <div class="eyebrow">
+              <span class="dot-maroon" aria-hidden="true"></span>
+              <span data-i18n="eyebrow_proj">DOKUMENTASI</span>
+            </div>
+            <h2 class="section-heading" id="projects-heading" data-i18n="proj_heading">Projects &amp; Academic Works</h2>
+          </div>
+          <p class="section-desc" data-i18n="proj_note">
+            Klik folder utama di bawah untuk membuka dokumentasi magang industri, Internet of Things (IoT), pengembangan web, dan rekayasa jaringan.
+          </p>
+        </div>
+
+        <div class="master-folder-stage">
+          <button
+            class="folder-card folder-navy folder-card--master"
+            id="toggle-archive-folder"
+            type="button"
+            aria-expanded="false"
+            aria-controls="archive-subfolders"
+            aria-label="Buka atau tutup folder dokumentasi Projek dan Magang">
+            <span class="folder-inner">
+              <span class="folder-back"></span>
+              <span class="folder-papers" aria-hidden="true">
+                <span class="paper p1 paper--photo"><img src="assets/images/magang-doc-1.jpg" alt="" loading="lazy" style="object-position: center 75%;"></span>
+                <span class="paper p2 paper--photo"><img src="assets/images/iot-doc-1.jpg" alt="" loading="lazy"></span>
+                <span class="paper p3 paper--photo"><img src="assets/images/web-dev-doc-1.jpg" alt="" loading="lazy"></span>
+              </span>
+              <span class="folder-front">
+                <span class="folder-meta">
+                  <small>ARSIP &middot; 5 FOLDER</small>
+                  <b>Dokumentasi Kegiatan Kuliah</b>
+                  <span class="folder-sub">Klik untuk membuka folder dokumentasi</span>
+                </span>
+                <span class="folder-arrow" aria-hidden="true">&darr;</span>
+              </span>
+            </span>
+          </button>
+        </div>
+
+        <div class="folders-grid folders-grid--sub" id="archive-subfolders" hidden>
+          <!-- Folder 1 (Mustard Gold) -->
+          <button class="folder-card folder-gold" style="--stagger: 0;" type="button" data-open-project="project-2" aria-label="Buka detail dan dokumentasi Magang Industri">
+            <span class="folder-inner">
+              <span class="folder-back"></span>
+              <span class="folder-papers" aria-hidden="true">
+                <span class="paper p1 paper--photo"><img src="assets/images/magang-doc-2.jpg" alt="" loading="lazy" style="object-position: center 75%;"></span>
+                <span class="paper p2 paper--photo"><img src="assets/images/magang-doc-1.jpg" alt="" loading="lazy"></span>
+                <span class="paper p3 paper--photo"><img src="assets/images/magang-doc-3.jpg" alt="" loading="lazy"></span>
+              </span>
+              <span class="folder-front">
+                <span class="folder-meta">
+                  <small>MAGANG &middot; 3 FOTO</small>
+                  <b>Magang Industri</b>
+                  <span class="folder-sub">MMI Engineer &middot; PT Yokogawa Indonesia</span>
+                </span>
+                <span class="folder-arrow" aria-hidden="true">&rarr;</span>
+              </span>
+            </span>
+          </button>
+
+          <!-- Folder 2 (Maroon / Rosewood) -->
+          <button class="folder-card folder-maroon" style="--stagger: 1;" type="button" data-open-project="org-1" aria-label="Buka detail dan dokumentasi Organisasi">
+            <span class="folder-inner">
+              <span class="folder-back"></span>
+              <span class="folder-papers" aria-hidden="true">
+                <span class="paper p1 paper--photo"><img src="assets/images/org-doc-1.jpg" alt="" loading="lazy" style="object-position: center top;"></span>
+                <span class="paper p2 paper--photo"><img src="assets/images/org-doc-4.jpg" alt="" loading="lazy" style="object-position: center top;"></span>
+                <span class="paper p3 paper--photo"><img src="assets/images/org-doc-6.png" alt="" loading="lazy" style="object-position: center center;"></span>
+              </span>
+              <span class="folder-front">
+                <span class="folder-meta">
+                  <small>ORGANISASI &middot; 6 FOTO</small>
+                  <b>Organisasi</b>
+                  <span class="folder-sub">HMJ Teknik Elektro &middot; Sekretaris II &amp; Litbang</span>
+                </span>
+                <span class="folder-arrow" aria-hidden="true">&rarr;</span>
+              </span>
+            </span>
+          </button>
+
+          <!-- Folder 3 (Navy) -->
+          <button class="folder-card folder-navy" style="--stagger: 2;" type="button" data-open-project="project-3" aria-label="Buka detail dan dokumentasi proyek Internet of Things (IoT)">
+            <span class="folder-inner">
+              <span class="folder-back"></span>
+              <span class="folder-papers" aria-hidden="true">
+                <span class="paper p1 paper--photo"><img src="assets/images/iot-doc-1.jpg" alt="" loading="lazy"></span>
+                <span class="paper p2 paper--photo"><img src="assets/images/iot-doc-2.jpg" alt="" loading="lazy"></span>
+                <span class="paper p3 paper--photo"><img src="assets/images/iot-doc-3.jpg" alt="" loading="lazy"></span>
+              </span>
+              <span class="folder-front">
+                <span class="folder-meta">
+                  <small>PROJECT 01 &middot; 3 FOTO</small>
+                  <b>Internet of Things (IoT)</b>
+                  <span class="folder-sub">Alat deteksi kebakaran terintegrasi web &amp; Telegram</span>
+                </span>
+                <span class="folder-arrow" aria-hidden="true">&rarr;</span>
+              </span>
+            </span>
+          </button>
+
+          <!-- Folder 4 (Mustard Gold) -->
+          <button class="folder-card folder-gold" style="--stagger: 3;" type="button" data-open-project="project-4" aria-label="Buka detail dan dokumentasi proyek Web Development">
+            <span class="folder-inner">
+              <span class="folder-back"></span>
+              <span class="folder-papers" aria-hidden="true">
+                <span class="paper p1 paper--photo"><img src="assets/images/web-dev-doc-1.jpg" alt="" loading="lazy"></span>
+                <span class="paper p2 paper--photo"><img src="assets/images/web-dev-doc-2.jpg" alt="" loading="lazy"></span>
+                <span class="paper p3 paper--photo"><img src="assets/images/web-dev-doc-3.jpg" alt="" loading="lazy"></span>
+              </span>
+              <span class="folder-front">
+                <span class="folder-meta">
+                  <small>PROJECT 02 &middot; 2 FOTO</small>
+                  <b>Web Development</b>
+                  <span class="folder-sub">Pembuatan website administrasi</span>
+                </span>
+                <span class="folder-arrow" aria-hidden="true">&rarr;</span>
+              </span>
+            </span>
+          </button>
+
+          <!-- Folder 5 (Maroon / Rosewood) -->
+          <button class="folder-card folder-maroon" style="--stagger: 4;" type="button" data-open-project="project-5" aria-label="Buka detail dan dokumentasi proyek Network Engineering">
+            <span class="folder-inner">
+              <span class="folder-back"></span>
+              <span class="folder-papers" aria-hidden="true">
+                <span class="paper p1 paper--photo"><img src="assets/images/network-eng-doc-1.jpg" alt="" loading="lazy"></span>
+                <span class="paper p2 paper--photo"><img src="assets/images/network-eng-doc-2.jpg" alt="" loading="lazy"></span>
+                <span class="paper p3 paper--photo"><img src="assets/images/network-eng-doc-3.jpg" alt="" loading="lazy"></span>
+              </span>
+              <span class="folder-front">
+                <span class="folder-meta">
+                  <small>PROJECT 03 &middot; 3 FOTO</small>
+                  <b>Network Engineering</b>
+                  <span class="folder-sub">Perancangan jaringan komputer FT UNNES</span>
+                </span>
+                <span class="folder-arrow" aria-hidden="true">&rarr;</span>
+              </span>
+            </span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- CERTIFICATES & TRAINING SECTION -->
+    <section class="section reveal" id="certificates" aria-labelledby="certificates-heading">
+      <div class="container">
+        <div class="eyebrow">
+          <span class="dot-gold" aria-hidden="true"></span>
+          <span data-i18n="eyebrow_cert">SERTIFIKAT &amp; PELATIHAN</span>
+        </div>
+        <h2 class="section-heading" id="certificates-heading" data-i18n="cert_heading">Certificates &amp; Training</h2>
+
+        <div class="cert-grid">
+          <article class="glass-panel cert-item">
+            <button class="cert-thumb cert-thumb--real" type="button" data-open-cert="cert-yokogawa-ojt" aria-label="Pratinjau sertifikat magang industri PT Yokogawa Indonesia">
+              <img
+                class="cert-thumb-img"
+                src="assets/certificates/yokogawa-internship-2026.png"
+                alt="Sertifikat On The Job Training PT Yokogawa Indonesia — Syifa Anjani Rahman (2026)"
+                loading="lazy">
+              <span class="cert-action-pill" data-i18n="cert_preview">Pratinjau</span>
+            </button>
+            <div class="cert-body">
+              <div class="cert-meta-row">
+                <span class="cert-issuer">PT Yokogawa Indonesia</span>
+                <time datetime="2026">2026</time>
+              </div>
+              <h3>On The Job Training &ndash; Engineering Department</h3>
+            </div>
+          </article>
+
+          <article class="glass-panel cert-item">
+            <button class="cert-thumb cert-thumb--real" type="button" data-open-cert="cert-ccna-ensa" aria-label="Pratinjau sertifikat CCNA Enterprise Networking, Security, and Automation">
+              <img
+                class="cert-thumb-img"
+                src="assets/certificates/ccna-enterprise-networking-2026.png"
+                alt="Sertifikat CCNA: Enterprise Networking, Security, and Automation — Syifa Anjani Rahman (2026)"
+                loading="lazy">
+              <span class="cert-action-pill" data-i18n="cert_preview">Pratinjau</span>
+            </button>
+            <div class="cert-body">
+              <div class="cert-meta-row">
+                <span class="cert-issuer">Cisco Networking Academy</span>
+                <time datetime="2026">2026</time>
+              </div>
+              <h3>CCNA: Enterprise Networking, Security, and Automation</h3>
+            </div>
+          </article>
+
+          <article class="glass-panel cert-item">
+            <button class="cert-thumb cert-thumb--real" type="button" data-open-cert="cert-ccna" aria-label="Pratinjau sertifikat CCNA Switching, Routing, and Wireless Essentials">
+              <img
+                class="cert-thumb-img"
+                src="assets/certificates/ccna-switching-routing-wireless-2025.png"
+                alt="Sertifikat CCNA: Switching, Routing, and Wireless Essentials — Syifa Anjani Rahman (2025)"
+                loading="lazy">
+              <span class="cert-action-pill" data-i18n="cert_preview">Pratinjau</span>
+            </button>
+            <div class="cert-body">
+              <div class="cert-meta-row">
+                <span class="cert-issuer">Cisco Networking Academy</span>
+                <time datetime="2025">2025</time>
+              </div>
+              <h3>CCNA: Dasar-Dasar Switching, Routing, dan Nirkabel</h3>
+            </div>
+          </article>
+
+          <article class="glass-panel cert-item">
+            <button class="cert-thumb cert-thumb--real" type="button" data-open-cert="cert-linux" aria-label="Pratinjau sertifikat Linux Unhatched">
+              <img
+                class="cert-thumb-img"
+                src="assets/certificates/linux-unhatched-2024.png"
+                alt="Sertifikat Linux Unhatched — Syifa Anjani Rahman (2024)"
+                loading="lazy">
+              <span class="cert-action-pill" data-i18n="cert_preview">Pratinjau</span>
+            </button>
+            <div class="cert-body">
+              <div class="cert-meta-row">
+                <span class="cert-issuer">Cisco Networking Academy</span>
+                <time datetime="2024">2024</time>
+              </div>
+              <h3>Linux Unhatched</h3>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. SECTION KONTAK -->
+    <section class="section reveal" id="contact" aria-labelledby="contact-heading">
+      <div class="container">
+        <div class="contact-card">
+          <div class="contact-left">
+            <div class="eyebrow">
+              <span class="dot-maroon" aria-hidden="true"></span>
+              <span data-i18n="eyebrow_contact">KONTAK</span>
+            </div>
+            <h2 class="contact-title" id="contact-heading" data-i18n="contact_title">Mari bekerja sama</h2>
+            <p class="contact-intro" data-i18n="contact_intro">
+              Terbuka untuk kesempatan belajar, kolaborasi, dan pengembangan diri di bidang telekomunikasi dan teknologi industri.
+            </p>
+          </div>
+
+          <div class="contact-right">
+            <ul class="contact-list">
+              <li class="contact-row">
+                <div class="contact-who">
+                  <span class="c-icon c-icon--maroon" aria-hidden="true">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+                  </span>
+                  <div>
+                    <small>EMAIL</small>
+                    <a class="c-val" href="mailto:syifaanjani098@gmail.com">syifaanjani098@gmail.com</a>
+                  </div>
+                </div>
+                <button class="btn-copy" type="button" data-copy="syifaanjani098@gmail.com" data-i18n="btn_copy">Salin</button>
+              </li>
+
+              <li class="contact-row">
+                <div class="contact-who">
+                  <span class="c-icon c-icon--navy" aria-hidden="true">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+                  </span>
+                  <div>
+                    <small data-i18n="lbl_location">LOKASI</small>
+                    <span class="c-val">Semarang,  Jawa Tengah, Indonesia</span>
+                  </div>
+                </div>
+              </li>
+              <li class="contact-row">
+                <div class="contact-who">
+                  <span class="c-icon c-icon--slate" aria-hidden="true">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg>
+                  </span>
+                  <div>
+                    <small>LINKEDIN</small>
+                    <a href="https://www.linkedin.com/in/syifa-anjani-rahman-b28b9a376" target="_blank" rel="noopener noreferrer" class="c-val">
+                      linkedin.com/in/syifa-anjani-rahman
+                    </a>
+                  </div>
+                </div>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>&copy; 2026 Syifa Anjani Rahman</span>
+      <div class="footer-right">
+        <span>Telecommunication Engineering &middot; Semarang, Indonesia</span>
+        <button class="back-to-top" id="back-to-top" type="button" aria-label="Kembali ke atas">&uarr;</button>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Project Slot Modal -->
+  <div class="modal-backdrop" id="project-modal" hidden role="dialog" aria-modal="true" aria-labelledby="pm-title">
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <span class="modal-tag" id="pm-slot">SLOT 01</span>
+        <button class="modal-close" type="button" data-close-modal="project-modal" aria-label="Tutup detail proyek">&times;</button>
+      </div>
+      <div class="modal-body">
+        <div class="modal-meta">
+          <span id="pm-category">Category: To Be Added</span>
+          <span id="pm-year">Year: YYYY</span>
+        </div>
+        <h3 id="pm-title">Academic / Engineering Project 01</h3>
+        <p class="modal-desc" id="pm-desc">Project details will be added soon.</p>
+        <div class="modal-box">
+          <small>TOOLS &amp; TECHNOLOGIES</small>
+          <p id="pm-tools">Tools / Technologies</p>
+        </div>
+        <div class="modal-box" id="pm-gallery-box" hidden>
+          <small>DOKUMENTASI PROYEK</small>
+          <div class="pm-gallery" id="pm-gallery"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Certificate Preview Modal -->
+  <div class="modal-backdrop" id="cert-modal" hidden role="dialog" aria-modal="true" aria-labelledby="cm-title">
+    <div class="modal-dialog modal-dialog--wide">
+      <div class="modal-header">
+        <span class="modal-tag" id="cm-org">CISCO NETWORKING ACADEMY</span>
+        <button class="modal-close" type="button" data-close-modal="cert-modal" aria-label="Tutup pratinjau sertifikat">&times;</button>
+      </div>
+      <div class="modal-body">
+        <div class="cert-modal-stage" id="cm-stage"></div>
+        <div class="cert-modal-footer">
+          <div>
+            <h3 id="cm-title">Certificate Title</h3>
+            <p id="cm-meta">Cisco Networking Academy &middot; 2025</p>
+          </div>
+          <div class="cert-modal-nav">
+            <button class="btn btn-outline btn-sm" id="cm-prev" type="button">Prev</button>
+            <button class="btn btn-outline btn-sm" id="cm-next" type="button">Next</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast -->
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

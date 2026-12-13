@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="SAR Monogram">
+  <rect width="64" height="64" rx="10" fill="#2D3A47"/>
+  <rect x="3" y="3" width="58" height="58" rx="8" fill="none" stroke="#A8B58A" stroke-width="2"/>
+  <path d="M12 18h8M12 18v8M52 46h-8M52 46v-8" stroke="#F7C8D3" stroke-width="2" stroke-linecap="square"/>
+  <text x="32" y="39" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-weight="700" font-size="22" letter-spacing="1" fill="#FFF7E6">SAR</text>
+</svg>
